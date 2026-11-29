@@ -1,0 +1,20 @@
+{
+  "name": "monster-idle-rpg",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Capacitor Android starter project for a portrait idle monster RPG",
+  "scripts": {
+    "start": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "cap:sync": "npx cap sync android",
+    "android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "vite": "^6.3.5"
+  }
+}

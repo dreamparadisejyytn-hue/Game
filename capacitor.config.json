@@ -1,0 +1,8 @@
+{
+  "appId": "com.example.monsteridlerle",
+  "appName": "Monster Idle RPG",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
